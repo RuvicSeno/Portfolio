@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bonifacio Global City (BGC) 3D Environment for CourseDrive Level 5 by Ruvic Christian R. Seno." />
+  <title>BGC 3D Environment | Ruvic Christian R. Seno</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html#top">
+        <span>Ruvic Seno Portfolio</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#certifications">Certifications</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="subpage-hero">
+    <div class="subpage-hero-inner">
+      <a class="breadcrumb-back" href="index.html#projects">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Projects
+      </a>
+      <div class="kicker">3D Modeling · Environment Art · CourseDrive Level 5</div>
+      <h1>Bonifacio Global City (BGC) 3D Map</h1>
+      <p>
+        A mobile-optimized 3D urban driving environment modeled in Blender and exported to GLB for
+        CourseDrive's Level 5 rainy-weather simulation in Godot Engine 4.
+      </p>
+      <div class="subpage-meta">
+        <span class="badge"><i class="fas fa-cubes" aria-hidden="true"></i> Role: 3D Environment Modeler</span>
+        <span class="badge"><i class="fas fa-city" aria-hidden="true"></i> Urban Grid &amp; Landmarks</span>
+        <span class="badge"><i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile-Optimized GLB</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="content-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">01</span>
+          <h2>Interactive 3D Viewport</h2>
+        </div>
+        <p>Orbit, pan, and zoom around the exported Level5_BGC.glb environment</p>
+      </div>
+
+      <article class="viewer-card">
+        <div class="viewer-stage">
+          <model-viewer
+            src="models/Level5_BGC.glb"
+            poster="images/bgc-1.png"
+            alt="Interactive 3D model of the Bonifacio Global City urban grid"
+            camera-controls
+            touch-action="pan-y"
+            shadow-intensity="0.8"
+            exposure="1.0">
+          </model-viewer>
+          <span class="viewer-hint"><i class="fas fa-cube" aria-hidden="true"></i> Drag to orbit · Scroll to zoom</span>
+        </div>
+        <div class="gallery-caption">
+          <div>
+            <h3>Level5_BGC.glb — Live 3D Model</h3>
+            <p>Includes Bonifacio High Street, commercial towers, Yellow Box Junctions, road markings, and billboard vegetation optimized for mobile rendering.</p>
+          </div>
+          <div class="tags" style="margin-top: 0;">
+            <span class="tag">Blender</span>
+            <span class="tag">GLB</span>
+            <span class="tag">Godot 4</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="section-header" style="margin-top: 38px;">
+        <div class="section-title-group">
+          <span class="section-num">02</span>
+          <h2>Rendered Screenshots</h2>
+        </div>
+        <p>Click any render to inspect it in full-screen view</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <div class="gallery-media" role="button" tabindex="0" data-lightbox-src="images/bgc-1.png" data-lightbox-caption="BGC 3D Environment — Aerial overview of the urban grid, towers, and central parkways.">
+            <img src="images/bgc-1.png" alt="Aerial 3D render of the Bonifacio Global City environment" />
+            <span class="gallery-zoom-hint"><i class="fas fa-expand" aria-hidden="true"></i> Click to enlarge</span>
+          </div>
+          <div class="gallery-caption">
+            <div>
+              <h3>Aerial District Overview</h3>
+              <p>Wide view of the BGC road network, commercial high-rises, and greenway corridors.</p>
+            </div>
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Aerial View</span>
+              <span class="tag">Level 5</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="gallery-media" role="button" tabindex="0" data-lightbox-src="images/bgc-2.png" data-lightbox-caption="BGC 3D Environment — Close-up of the commercial district, central green strip, and intersections.">
+            <img src="images/bgc-2.png" alt="Closer 3D render of BGC commercial towers and intersections" />
+            <span class="gallery-zoom-hint"><i class="fas fa-expand" aria-hidden="true"></i> Click to enlarge</span>
+          </div>
+          <div class="gallery-caption">
+            <div>
+              <h3>Commercial Corridor &amp; Intersections</h3>
+              <p>Detailed building facades, textured streetscapes, and intersection geometry designed for traffic simulation.</p>
+            </div>
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Architecture</span>
+              <span class="tag">Texturing</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-top-wrap" style="margin-top: 32px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a class="btn" href="index.html#projects">
+          <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Projects
+        </a>
+        <a class="back-top" href="#top">
+          <i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ruvic Christian R. Seno · Personal Portfolio</p>
+    <p>Built with Semantic HTML5 &amp; CSS3</p>
+  </footer>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const closeBtn = document.getElementById("lightbox-close");
+      document.querySelectorAll("[data-lightbox-src]").forEach((item) => {
+        const img = item.querySelector("img");
+        const open = () => {
+          lightboxImg.src = item.getAttribute("data-lightbox-src");
+          lightboxImg.alt = img ? img.alt : "";
+          lightboxCaption.textContent = item.getAttribute("data-lightbox-caption") || "";
+          lightbox.classList.add("is-open");
+          closeBtn.focus();
+        };
+        item.addEventListener("click", open);
+        item.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+        });
+      });
+      const close = () => { lightbox.classList.remove("is-open"); lightboxImg.src = ""; };
+      closeBtn.addEventListener("click", close);
+      lightbox.addEventListener("click", (e) => { if (e.target === lightbox) close(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("is-open")) close(); });
+    })();
+  </script>
+</body>
+</html>

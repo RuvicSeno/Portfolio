@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SM Mall of Asia (MOA) Complex 3D Environment for CourseDrive Level 4 by Ruvic Christian R. Seno." />
+  <title>SM MOA 3D Environment | Ruvic Christian R. Seno</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="index.html#top">
+        <span>Ruvic Seno Portfolio</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#certifications">Certifications</a>
+        <a href="index.html#education">Education</a>
+        <a href="index.html#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="subpage-hero">
+    <div class="subpage-hero-inner">
+      <a class="breadcrumb-back" href="index.html#projects">
+        <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Projects
+      </a>
+      <div class="kicker">3D Modeling · Environment Art · CourseDrive Level 4</div>
+      <h1>SM Mall of Asia (MOA) 3D Complex</h1>
+      <p>
+        A large-scale 3D driving environment of the SM Mall of Asia Complex—featuring the MOA Globe
+        roundabout, MOA Arena, IKEA, SMDC towers, and multi-lane avenues—built in Blender for CourseDrive Level 4.
+      </p>
+      <div class="subpage-meta">
+        <span class="badge"><i class="fas fa-cubes" aria-hidden="true"></i> Role: 3D Environment Modeler</span>
+        <span class="badge"><i class="fas fa-globe-asia" aria-hidden="true"></i> MOA Globe &amp; Roundabout</span>
+        <span class="badge"><i class="fas fa-mobile-alt" aria-hidden="true"></i> Mobile-Optimized GLB</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="content-section">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">01</span>
+          <h2>Interactive 3D Viewport</h2>
+        </div>
+        <p>Orbit, pan, and zoom around the exported MOA.glb complex</p>
+      </div>
+
+      <article class="viewer-card">
+        <div class="viewer-stage">
+          <model-viewer
+            src="models/MOA.glb"
+            poster="images/moa-1.png"
+            alt="Interactive 3D model of the SM Mall of Asia Complex"
+            camera-controls
+            touch-action="pan-y"
+            shadow-intensity="0.8"
+            exposure="1.0">
+          </model-viewer>
+          <span class="viewer-hint"><i class="fas fa-cube" aria-hidden="true"></i> Drag to orbit · Scroll to zoom</span>
+        </div>
+        <div class="gallery-caption">
+          <div>
+            <h3>MOA.glb — Live 3D Model</h3>
+            <p>Features multi-lane roundabouts, EDSA/J.W. Diokno Blvd road networks, landmarks, and modular building facades optimized for night-mode driving.</p>
+          </div>
+          <div class="tags" style="margin-top: 0;">
+            <span class="tag">Blender</span>
+            <span class="tag">GLB</span>
+            <span class="tag">Godot 4</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="section-header" style="margin-top: 38px;">
+        <div class="section-title-group">
+          <span class="section-num">02</span>
+          <h2>Rendered Screenshots</h2>
+        </div>
+        <p>Click any render to inspect it in full-screen view</p>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <div class="gallery-media" role="button" tabindex="0" data-lightbox-src="images/moa-1.png" data-lightbox-caption="SM MOA 3D Complex — Overview showing the MOA Globe roundabout, IKEA, MOA Arena, and surrounding blocks.">
+            <img src="images/moa-1.png" alt="Aerial 3D render of the SM Mall of Asia Complex" />
+            <span class="gallery-zoom-hint"><i class="fas fa-expand" aria-hidden="true"></i> Click to enlarge</span>
+          </div>
+          <div class="gallery-caption">
+            <div>
+              <h3>MOA Complex &amp; Globe Roundabout</h3>
+              <p>Full complex layout centered on the iconic MOA Globe roundabout, flanked by IKEA, MOA Arena, and commercial avenues.</p>
+            </div>
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Aerial View</span>
+              <span class="tag">Level 4</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <div class="gallery-media" role="button" tabindex="0" data-lightbox-src="images/moa-2.png" data-lightbox-caption="SM MOA 3D Complex — Close-up of SMDC residential towers, Shore Residences, and surrounding road corridors.">
+            <img src="images/moa-2.png" alt="Closer 3D render of SMDC towers and road corridors in the MOA map" />
+            <span class="gallery-zoom-hint"><i class="fas fa-expand" aria-hidden="true"></i> Click to enlarge</span>
+          </div>
+          <div class="gallery-caption">
+            <div>
+              <h3>Residential &amp; Commercial Corridors</h3>
+              <p>Surrounding SMDC towers, parking grounds, and multi-lane intersections built for high-density traffic AI.</p>
+            </div>
+            <div class="tags" style="margin-top: 0;">
+              <span class="tag">Architecture</span>
+              <span class="tag">Road Network</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-top-wrap" style="margin-top: 32px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+        <a class="btn" href="index.html#projects">
+          <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Projects
+        </a>
+        <a class="back-top" href="#top">
+          <i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close preview">
+      <i class="fas fa-times" aria-hidden="true"></i>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ruvic Christian R. Seno · Personal Portfolio</p>
+    <p>Built with Semantic HTML5 &amp; CSS3</p>
+  </footer>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const closeBtn = document.getElementById("lightbox-close");
+      document.querySelectorAll("[data-lightbox-src]").forEach((item) => {
+        const img = item.querySelector("img");
+        const open = () => {
+          lightboxImg.src = item.getAttribute("data-lightbox-src");
+          lightboxImg.alt = img ? img.alt : "";
+          lightboxCaption.textContent = item.getAttribute("data-lightbox-caption") || "";
+          lightbox.classList.add("is-open");
+          closeBtn.focus();
+        };
+        item.addEventListener("click", open);
+        item.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); }
+        });
+      });
+      const close = () => { lightbox.classList.remove("is-open"); lightboxImg.src = ""; };
+      closeBtn.addEventListener("click", close);
+      lightbox.addEventListener("click", (e) => { if (e.target === lightbox) close(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && lightbox.classList.contains("is-open")) close(); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Ruvic Christian R. Seno — Web Developer, Game Developer, and IT Student." />
+  <title>Ruvic Christian R. Seno | Portfolio</title>
+
+  <!-- Main Stylesheet (Crimson Red Theme) -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<!-- id="top" is placed on <body> (not on the sticky header) so "Back to top" always scrolls to the very top -->
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION HEADER
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a class="brand" href="#top">
+        <span>Ruvic Seno Portfolio</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       1. HOME / HERO SECTION
+       ===================================================================== -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-portrait">
+        <div class="avatar-frame">
+          <!-- PROFILE PIC -->
+          <img src="images/Seno2.jpg" alt="Profile picture of Ruvic Christian R. Seno" />
+        </div>
+        <span class="status-pill">Open to OJT &amp; Collaboration</span>
+      </div>
+
+      <div class="hero-copy">
+        <div class="kicker">Web Developer · Game Developer · IT Student</div>
+        <h1>Ruvic Christian R. Seno</h1>
+        <p>
+          I'm an aspiring web and game developer skilled in Python, HTML/CSS, JavaScript,
+          Java, C++, Godot Engine, and network design. My goal is to create responsive,
+          user-centered web applications and interactive games while growing in a
+          collaborative IT environment.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">Explore Projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-ghost" href="#contact">Get In Touch</a>
+          <div class="hero-socials" aria-label="Social links">
+            <a href="mailto:ainsmegunee@example.com" title="Email Ruvic" aria-label="Email">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/RuvicSeno" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+              <i class="fab fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ruvic-christian-se%C3%B1o-b25746277/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+              <i class="fab fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/ruvic.seno.393" target="_blank" rel="noopener noreferrer" title="Facebook" aria-label="Facebook">
+              <i class="fab fa-facebook" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Highlights Strip -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <strong>6+ Projects</strong>
+        <span>Web, Game, Network &amp; Animation</span>
+      </div>
+      <div class="stat-item">
+        <strong>Core Stack</strong>
+        <span>Python · HTML/CSS/JS · Java · C++</span>
+      </div>
+      <div class="stat-item">
+        <strong>Game &amp; Network</strong>
+        <span>Godot Engine · Cisco Packet Tracer</span>
+      </div>
+      <div class="stat-item">
+        <strong>Location</strong>
+        <span>Philippines</span>
+      </div>
+    </div>
+  </section>
+
+  <main id="main-content">
+
+    <!-- ===================================================================
+         2. ABOUT ME SECTION
+         =================================================================== -->
+    <section class="content-section" id="about">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">01</span>
+          <h2>About Me</h2>
+        </div>
+        <p>Background, academic focus, and career direction</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="card">
+          <p>
+            Hi! I'm <strong>Ruvic Christian R. Seno</strong>, an aspiring web developer and
+            game developer with practical experience in <strong>Python</strong>,
+            <strong>HTML5/CSS3/JavaScript</strong>, <strong>Java</strong>,
+            <strong>intermediate C++</strong>, and the <strong>Godot Engine</strong>.
+          </p>
+          <p>
+            Alongside software and web development, I've designed office network topologies
+            in Cisco Packet Tracer and produced frame-by-frame animation for academic group
+            work. I care about clean structure, Human-Computer Interaction (HCI) usability,
+            and continuous learning through real-world projects.
+          </p>
+        </div>
+
+        <div class="card">
+          <!-- TODO: Update Program, Year Level, and University with your actual info -->
+          <ul class="details-list">
+            <li><strong>Program</strong><span>[BSIT - Game Development]</span></li>
+            <li><strong>Year Level</strong><span>[4th Year]</span></li>
+            <li><strong>University</strong><span align="right">[The University of Perpetual Help System Dalta]</span></li>
+            <li><strong>Location</strong><span>Philippines</span></li>
+            <li><strong>Focus</strong><span>Networking &amp; Game Dev</span></li>
+            <li><strong>Status</strong><span>OJT / Entry-Level</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3 & 4. TECHNICAL & PROFESSIONAL SKILLS SECTION
+         =================================================================== -->
+    <section class="content-section" id="skills">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">02</span>
+          <h2>Technical &amp; Professional Skills</h2>
+        </div>
+        <p>Tools, languages, and workplace competencies</p>
+      </div>
+
+      <div class="skills-layout">
+        <!-- 3. Technical Skills (2x2 Grid) -->
+        <div class="tech-stack-grid">
+          <article class="skill-box">
+            <h3><i class="fas fa-code" aria-hidden="true"></i> Web &amp; Scripting</h3>
+            <p>Responsive semantic layouts, interactive UI, and static site deployment.</p>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <h3><i class="fas fa-laptop-code" aria-hidden="true"></i> Programming</h3>
+            <p>Object-oriented programming, scripting, and problem-solving logic.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Java</span>
+              <span class="tag">C++ (Intermediate)</span>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <h3><i class="fas fa-gamepad" aria-hidden="true"></i> Game &amp; Multimedia</h3>
+            <p>2D and 3D game mechanics, Modeling, and frame-by-frame animation.</p>
+            <div class="tags">
+              <span class="tag">Godot Engine</span>
+              <span class="tag">2D and 3D Modeling/Animation</span>
+              <span class="tag">Game Logic</span>
+            </div>
+          </article>
+
+          <article class="skill-box">
+            <h3><i class="fas fa-network-wired" aria-hidden="true"></i> Networking &amp; Data</h3>
+            <p>Office network topology design, web scraping, and data organization.</p>
+            <div class="tags">
+              <span class="tag">Cisco Packet Tracer</span>
+              <span class="tag">Web Scraping</span>
+              <span class="tag">Databases</span>
+              <span class="tag">Git &amp; GitHub</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4. Professional Skills (Dark Crimson Spotlight Panel) -->
+        <aside class="soft-skills-panel" aria-label="Professional skills">
+          <div>
+            <h3>Professional Skills</h3>
+            <p>Core strengths practiced through team projects and class presentations:</p>
+            <ul class="soft-list">
+              <li><i class="fas fa-comments" aria-hidden="true"></i> Communication &amp; Presentation</li>
+              <li><i class="fas fa-users" aria-hidden="true"></i> Teamwork &amp; Collaboration</li>
+              <li><i class="fas fa-flag" aria-hidden="true"></i> Leadership &amp; Accountability</li>
+              <li><i class="fas fa-lightbulb" aria-hidden="true"></i> Problem-Solving &amp; Critical Thinking</li>
+              <li><i class="fas fa-clock" aria-hidden="true"></i> Time Management &amp; Adaptability</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. EXPERIENCE SECTION
+         =================================================================== -->
+    <section class="content-section" id="experience">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">03</span>
+          <h2>Experience</h2>
+        </div>
+        <p>Academic collaboration, project builds, and OJT readiness</p>
+      </div>
+
+      <div class="experience-grid">
+        <article class="card exp-card">
+          <span class="badge-date">3D Art &amp; Simulation</span>
+          <h3>3D Modeler &amp; Environment Artist</h3>
+          <div class="exp-org">CourseDrive &amp; Blender Projects</div>
+          <ul>
+            <li>Modeled and textured stylized 3D characters (<em>Armored Hero</em> and <em>Antagonist Lich</em>) in Blender with game-ready topology.</li>
+            <li>Built mobile-optimized 3D Philippine urban driving environments (SM Mall of Asia Complex &amp; Bonifacio Global City) exported to GLB for Godot Engine 4.</li>
+            <li>Created 3D animated storytelling scenes and lighting setups for <em>The Last Spark Trilogy</em>.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-card">
+          <span class="badge-date">Academic Group Project</span>
+          <h3>Multimedia &amp; Animation Contributor</h3>
+          <div class="exp-org">"Sarah Lost in The Mall" Final Project</div>
+          <ul>
+            <li>Collaborated with classmates to storyboard and produce a short animated film.</li>
+            <li>Created frame-by-frame animation sequences and coordinated team deliverables.</li>
+            <li>Presented the finished project during final class evaluation.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-card">
+          <span class="badge-date">2024 – Present</span>
+          <h3>Web &amp; Game Developer</h3>
+          <div class="exp-org">Academic &amp; Personal Builds</div>
+          <ul>
+            <li>Built and deployed the SF6 Web Scraper on Render and developed responsive web portfolios.</li>
+            <li>Developed a PingPong game in Godot Engine and contributed to the 3D CourseDrive simulator.</li>
+            <li>Designed a 1,400 sq. office network floor plan in Cisco Packet Tracer.</li>
+          </ul>
+        </article>
+
+        <article class="card exp-card">
+          <span class="badge-date">OJT Preparation · Update</span>
+          <h3>IT / Web Development Trainee</h3>
+          <div class="exp-org">[Update with OJT Company or Keep as Preparation]</div>
+          <ul>
+            <li>Prepared in HTML5/CSS3 responsive design, Python, Java, and basic networking.</li>
+            <li>Practiced GitHub version control and clear technical documentation.</li>
+            <li><em>Replace with actual OJT duties and competencies once completed.</em></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. PROJECTS SECTION
+         HOW TO ADD A NEW PROJECT:
+         Copy the commented-out <article class="project-card"> template at
+         the bottom of .project-grid, paste it right above the comment, and edit!
+         =================================================================== -->
+    <section class="content-section" id="projects">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">04</span>
+          <h2>Projects</h2>
+        </div>
+        <p>Completed web, game, networking, 3D modeling, and animation projects</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/l3bg7nmfPpPzam5jOVlaUFww.png" alt="SF6 Web Scraper preview" />
+            <span class="project-cat">Web App</span>
+          </div>
+          <div class="project-body">
+            <h3>SF6 Web Scraper</h3>
+            <div class="project-role">Role: Solo Developer</div>
+            <p>A dedicated web app built to scrape and display Street Fighter 6 game information.</p>
+            <ul>
+              <li>Automated extraction and formatting of online game data.</li>
+              <li>Deployed live on Render for public access.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Python</span>
+                <span class="tag">Scraping</span>
+              </div>
+              <a class="project-link" href="https://sf6-web-scraper.onrender.com/" target="_blank" rel="noopener noreferrer">Visit App ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/Ping.png" alt="PingPong Game in Godot Engine screenshot" />
+            <span class="project-cat">Game Dev</span>
+          </div>
+          <div class="project-body">
+            <h3>PingPong Game</h3>
+            <div class="project-role">Role: Game Designer &amp; Programmer</div>
+            <p>An arcade-style PingPong game built using the Godot Engine.</p>
+            <ul>
+              <li>Implemented paddle controls, ball physics, collisions, and scoring.</li>
+              <li>Packaged and shared a playable demo build.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Godot Engine</span>
+                <span class="tag">2D Physics</span>
+              </div>
+              <a class="project-link" href="https://drive.google.com/file/d/1hJjITGT3Z5Iwb1TZKTxiAhysTAo3HN-6/view?usp=sharing" target="_blank" rel="noopener noreferrer">View Demo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/CPT.png" alt="Cisco Packet Tracer Office Network Floor Plan" />
+            <span class="project-cat">Networking</span>
+          </div>
+          <div class="project-body">
+            <h3>Cisco Office Network Floor Plan</h3>
+            <div class="project-role">Role: Network Designer</div>
+            <p>A structured network layout for a 1,400 sq. office building connected to an ISP.</p>
+            <ul>
+              <li>Mapped device placement, cabling, and routing across the floor plan.</li>
+              <li>Simulated ISP connectivity in Cisco Packet Tracer.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Packet Tracer</span>
+                <span class="tag">Networking</span>
+              </div>
+              <a class="project-link" href="cpt.html">Screenshots ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 4 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/Screenshot (88).png" alt="Sarah Lost in The Mall short animation frame" />
+            <span class="project-cat">Group Project</span>
+          </div>
+          <div class="project-body">
+            <h3>"Sarah Lost in The Mall"</h3>
+            <div class="project-role">Role: Animator &amp; Team Member</div>
+            <p>A frame-by-frame short animation created on mobile for a final group project.</p>
+            <ul>
+              <li>Illustrated and sequenced frames to tell a short story.</li>
+              <li>Collaborated with teammates for final presentation.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Animation</span>
+                <span class="tag">Teamwork</span>
+              </div>
+              <a class="project-link" href="sarah-animation.html">Watch ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 5 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/bgc-1.png" alt="Bonifacio Global City 3D Environment render" />
+            <span class="project-cat">3D Modeling</span>
+          </div>
+          <div class="project-body">
+            <h3>BGC 3D Map (CourseDrive)</h3>
+            <div class="project-role">Role: 3D Environment Modeler</div>
+            <p>A mobile-optimized 3D urban grid of Bonifacio Global City built for CourseDrive Level 5.</p>
+            <ul>
+              <li>Modeled commercial towers, road markings, and intersections in Blender.</li>
+              <li>Exported to GLB for rainy-weather driving simulation in Godot 4.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Blender</span>
+                <span class="tag">GLB</span>
+                <span class="tag">3D Map</span>
+              </div>
+              <a class="project-link" href="bgc-3d.html">View 3D ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 6 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/moa-1.png" alt="SM Mall of Asia Complex 3D Environment render" />
+            <span class="project-cat">3D Modeling</span>
+          </div>
+          <div class="project-body">
+            <h3>SM MOA 3D Complex (CourseDrive)</h3>
+            <div class="project-role">Role: 3D Environment Modeler</div>
+            <p>A large-scale 3D environment of the SM Mall of Asia Complex for CourseDrive Level 4.</p>
+            <ul>
+              <li>Built the MOA Globe roundabout, MOA Arena, IKEA, and SMDC corridors.</li>
+              <li>Optimized geometry and textures for mobile night-mode rendering.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Blender</span>
+                <span class="tag">GLB</span>
+                <span class="tag">3D Map</span>
+              </div>
+              <a class="project-link" href="moa-3d.html">View 3D ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 7 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/lich-1.png" alt="Antagonist Lich 3D Character render" />
+            <span class="project-cat">3D Character</span>
+          </div>
+          <div class="project-body">
+            <h3>Antagonist Lich</h3>
+            <div class="project-role">Role: 3D Character Modeler</div>
+            <p>A stylized dark-fantasy lich character modeled and textured in Blender.</p>
+            <ul>
+              <li>Sculpted bone-spiked armor, skull visage, and tattered robes.</li>
+              <li>UV-mapped and textured for real-time 3D inspection.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Blender</span>
+                <span class="tag">Character</span>
+              </div>
+              <a class="project-link" href="lich-3d.html">View 3D ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 8 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/hero-1.png" alt="Armored Hero 3D Character render" />
+            <span class="project-cat">3D Character</span>
+          </div>
+          <div class="project-body">
+            <h3>Armored Hero</h3>
+            <div class="project-role">Role: 3D Character Modeler</div>
+            <p>An armored knight protagonist character modeled and textured in Blender.</p>
+            <ul>
+              <li>Built modular helmet, chestplate, pauldrons, gauntlets, and boots.</li>
+              <li>Structured clean low-poly topology and metallic textures.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Blender</span>
+                <span class="tag">Character</span>
+              </div>
+              <a class="project-link" href="hero-3d.html">View 3D ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 9 -->
+        <article class="project-card">
+          <div class="project-media">
+            <img src="TheLastSparkTrilogy/Part1_Lumen.png" alt="The Last Spark Trilogy 3D animation preview" />
+            <span class="project-cat">3D Animation</span>
+          </div>
+          <div class="project-body">
+            <h3>The Last Spark Trilogy</h3>
+            <div class="project-role">Role: 3D Animator &amp; Modeler</div>
+            <p>A three-part 3D animated short following a glowing firefly across atmospheric scenes.</p>
+            <ul>
+              <li>Modeled props, set up dynamic lighting, and animated a 3-part story arc.</li>
+              <li>Rendered full video cut and scene stills for interactive playback.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">3D Animation</span>
+                <span class="tag">Lighting</span>
+              </div>
+              <a class="project-link" href="last-spark.html">Watch &amp; View ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===============================================================
+             TEMPLATE: Copy & paste this block to add a new Project!
+             ===============================================================
+        <article class="project-card">
+          <div class="project-media">
+            <img src="images/YOUR_IMAGE.png" alt="Project screenshot" />
+            <span class="project-cat">Category</span>
+          </div>
+          <div class="project-body">
+            <h3>Project Title</h3>
+            <div class="project-role">Role: Your Role</div>
+            <p>Short 1–2 sentence description of the project objective.</p>
+            <ul>
+              <li>Key contribution or feature 1.</li>
+              <li>Key contribution or feature 2.</li>
+            </ul>
+            <div class="project-footer">
+              <div class="tags" style="margin-top: 0;">
+                <span class="tag">Tech 1</span>
+                <span class="tag">Tech 2</span>
+              </div>
+              <a class="project-link" href="https://example.com" target="_blank" rel="noopener noreferrer">View ↗</a>
+            </div>
+          </div>
+        </article>
+        =================================================================== -->
+
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. RESEARCH SECTION
+         =================================================================== -->
+    <section class="content-section" id="research">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">05</span>
+          <h2>Research &amp; Presentations</h2>
+        </div>
+        <p>Capstone studies, research inquiry, and defense contributions</p>
+      </div>
+
+      <div class="research-grid">
+        <article class="card research-card">
+          <h3>Capstone / Undergraduate Research</h3>
+          <p><strong>CourseDrive: Interactive 3D Driver Education &amp; Practical Driving Evaluation Simulator</strong></p>
+          <p style="margin-top: 8px;">
+            Built in Godot Engine 4.7.2 with Jolt Physics 3D for Android and Windows, CourseDrive bridges
+            theoretical Philippine LTO road rules (R.A. 4136 / RPC Art. 365) and practical vehicle
+            operation through LTO quizzes, realistic traffic AI, and real-time violation evaluation.
+          </p>
+          <ul class="clean">
+            <li>Modeled and optimized the 3D urban environments for <strong>Level 4 (SM Mall of Asia Complex)</strong> and <strong>Level 5 (Bonifacio Global City)</strong>, exported to GLB for mobile performance.</li>
+            <li>Contributed to system prototyping and real-time compliance testing—covering traffic signal phases, signage legibility, and Level 4 night / Level 5 rainy-weather visibility.</li>
+            <li>Helped align scoring rubrics (70% driving evaluation, 30% quiz performance) and technical documentation with LTO licensing standards.</li>
+          </ul>
+        </article>
+
+        <article class="card research-card">
+          <h3>Presentation Contributions</h3>
+          <ul class="clean">
+            <li>Presented CourseDrive's purpose, 3D environment architecture, and live simulator demos during capstone evaluations and defenses.</li>
+            <li>Demonstrated how realistic Philippine road scenarios (MOA roundabouts and BGC wet-weather grids) train defensive driving and LTO compliance.</li>
+            <li>Explained technical workflows—including 3D asset optimization, Packet Tracer network layouts, and web scraping—clearly to peers and panelists.</li>
+          </ul>
+          <p style="margin-top: 12px;">
+            <strong>Focus:</strong> 3D Simulation Environments, Philippine LTO Road Safety Training, and Mobile-Optimized Game Development.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CERTIFICATIONS AND AWARDS SECTION
+         HOW TO ADD A NEW CERTIFICATION OR AWARD:
+         Copy the commented-out <article class="card cert-card"> block below
+         and paste it right above the comment.
+         =================================================================== -->
+    <section class="content-section" id="certifications">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">06</span>
+          <h2>Certifications &amp; Awards</h2>
+        </div>
+        <p>Certificates, seminars, workshops, and recognitions</p>
+      </div>
+
+      <div class="cert-grid">
+        <article class="card cert-card">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <div>
+            <span class="badge-date">Verified Digital Badge</span>
+            <h3>IC3 Digital Literacy Certification GS6 Level 1</h3>
+            <div class="cert-issuer">Issued by: Certiport, a Pearson VUE business</div>
+            <p>Validates foundational digital literacy across computing, key applications, and online communication.</p>
+            <p style="margin-top: 8px;">
+              <a class="project-link" href="https://www.credly.com/badges/6351e1b7-c3dd-4571-88e4-4ed02628650f/linked_in_profile" target="_blank" rel="noopener noreferrer">View Credly Badge ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card cert-card">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <div>
+            <span class="badge-date">February 26, 2024</span>
+            <h3>Learn Lua Course</h3>
+            <div class="cert-issuer">Issued by: Codecademy</div>
+            <p>Certificate of completion for completing all course material in the Learn Lua programming course.</p>
+            <p style="margin-top: 8px;">
+              <a class="project-link" href="https://www.codecademy.com/profiles/RuvicSeno/certificates/e3155e16a391460a9c570ed00c9f964b" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- ===============================================================
+             TEMPLATE: Copy & paste this block to add a Certification/Award!
+             ===============================================================
+        <article class="card cert-card">
+          <div class="cert-icon" aria-hidden="true"><i class="fas fa-certificate"></i></div>
+          <div>
+            <span class="badge-date">Month Year</span>
+            <h3>Certification or Award Name</h3>
+            <div class="cert-issuer">Issued by: Organization Name</div>
+            <p>Short description of what you learned or achieved.</p>
+          </div>
+        </article>
+        =================================================================== -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         9. EDUCATION SECTION
+         =================================================================== -->
+    <section class="content-section" id="education">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">07</span>
+          <h2>Education</h2>
+        </div>
+        <p>Academic background and relevant coursework</p>
+      </div>
+
+      <div class="card edu-card">
+        <span class="badge-date">[Update Years · Expected Graduation]</span>
+        <h3>Bachelor of Science in Information Technology / Computer Science</h3>
+        <p style="margin: 2px 0 10px; color: var(--muted);">[Update University / College Name] · Philippines</p>
+        <p>
+          <strong>Relevant Coursework:</strong> Human-Computer Interaction (HCI), Web Development,
+          Object-Oriented Programming (Java, Python, C++), Networking (Cisco Packet Tracer),
+          Database Management, and Systems Analysis &amp; Design.
+        </p>
+        <hr style="border: 0; border-top: 1px solid var(--line); margin: 16px 0;" />
+        <strong>Professional Development</strong>
+        <ul class="clean">
+          <li>Applied HCI usability, semantic HTML5, and responsive CSS3 across web projects.</li>
+          <li>Built 2D game mechanics in Godot Engine and automated data scraping with Python.</li>
+          <li>Simulated office network designs and ISP routing in Cisco Packet Tracer.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         10. CONTACT SECTION
+         =================================================================== -->
+    <section class="content-section" id="contact">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-num">08</span>
+          <h2>Contact</h2>
+        </div>
+        <p>Open to OJT opportunities, collaborations, and inquiries</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="card contact-info">
+          <h3>Ruvic Christian R. Seno</h3>
+          <p><strong>Email:</strong> ainsmegunee@example.com</p>
+          <p><strong>Location:</strong> Philippines</p>
+          <p><strong>Interests:</strong> Networking · Game Development · IT</p>
+
+          <div class="links">
+            <a href="mailto:ainsmegunee@example.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+            <a href="https://github.com/RuvicSeno" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/ruvic-christian-se%C3%B1o-b25746277/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+            <a href="https://www.facebook.com/ruvic.seno.393" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook" aria-hidden="true"></i> Facebook</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin: 0 0 12px; color: var(--crimson-900);">Send a Message</h3>
+          <form action="https://formspree.io/f/xgvkvyye" method="POST" class="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="_replyto" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="note">
+        <strong>Quick Editing Reminder:</strong> Before publishing to GitHub Pages, replace any bracketed
+        <code>[Update ...]</code> placeholders (University, Year Level, Research title, Certifications, OJT details, and Email if needed) in <code>index.html</code>.
+      </div>
+    </section>
+
+    <div class="back-top-wrap">
+      <a class="back-top" href="#top"><i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ruvic Christian R. Seno · Personal Portfolio</p>
+    <p>Built with Semantic HTML5 &amp; CSS3</p>
+  </footer>
+</body>
+</html>
